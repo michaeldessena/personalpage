@@ -271,19 +271,19 @@ const personality = [
     },
     {
         label: 'Learning new things',
-        value: 6
+        value: 7
     },
     {
         label: 'Hard work & problem solving',
-        value: 5
+        value: 8
     },
     {
         label: 'Working under pressure',
-        value: 3
+        value: 5
     },
     {
         label: 'Coffee required',
-        value: 2
+        value: 5
     }
 ];
 
